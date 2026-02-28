@@ -1,0 +1,16 @@
+{
+  "name": "hello-world-backend",
+  "version": "1.0.0",
+  "description": "Hello World Counter Backend",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "migrate": "node migrate.js",
+    "start:with-migration": "node migrate.js && node app.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "pg": "^8.11.3"
+  }
+}
